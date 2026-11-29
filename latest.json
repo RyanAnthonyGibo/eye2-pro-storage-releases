@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "build": 2,
-  "download_url": "https://github.com/RyanAnthonyGibo/eye2-pro-storage-releases/releases/download/v1.1.0/Eye2ProStorage-1.1.0.zip",
-  "sha256": "08bf19e02d69673b805a86aeec0e48d9e553fa38f57b58cef15e85d10dc812c8",
-  "notes": "v1.1.0 notarizado pela Apple — abre direto no macOS sem aviso de privacidade",
-  "published_at": "2026-11-27T21:14:21Z"
+  "version": "1.1.1",
+  "build": 3,
+  "download_url": "https://github.com/RyanAnthonyGibo/eye2-pro-storage-releases/releases/download/v1.1.1/Eye2ProStorage-1.1.1.zip",
+  "sha256": "9fbc5cb947184edb893af77d61003e42c6ceed8391b9945f97ce04eeca544b35",
+  "notes": "Versão notarizada pela Apple — abre direto no macOS sem aviso de Privacidade e Segurança.",
+  "published_at": "2026-11-29T21:49:08Z"
 }
